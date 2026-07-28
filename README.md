@@ -15,3 +15,5 @@ Cisco CCNA Labs and Networking Projects
 |---|-----|--------|
 | 01 | Basic LAN | ✅ Completed |
 | 02 | Static Routing with VLSM | ✅ Completed |
+| 03 | Dynamic Routing with RIPv2 | ✅ Completed |
+
